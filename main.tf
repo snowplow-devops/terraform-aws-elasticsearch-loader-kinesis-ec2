@@ -327,13 +327,13 @@ locals {
 
 module "service" {
   source  = "snowplow-devops/service-ec2/aws"
-  version = "0.2.1"
+  version = "0.3.6"
 
   user_supplied_script = local.user_data
   name                 = var.name
   tags                 = local.tags
 
-  amazon_linux_2_ami_id       = var.amazon_linux_2_ami_id
+  amazon_linux_2023_ami_id    = var.amazon_linux_2023_ami_id
   instance_type               = var.instance_type
   ssh_key_name                = var.ssh_key_name
   iam_instance_profile_name   = aws_iam_instance_profile.instance_profile.name
