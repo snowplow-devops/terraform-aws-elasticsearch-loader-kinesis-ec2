@@ -112,14 +112,14 @@ locals {
 
 module "enriched_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.1.1"
+  version = "0.3.3"
 
   name = "enriched-stream"
 }
 
 module "bad_1_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.1.1"
+  version = "0.3.3"
 
   name = "bad-1-stream"
 }
@@ -158,14 +158,14 @@ module "es_loader_enriched" {
 ```hcl
 module "bad_1_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.1.1"
+  version = "0.3.3"
 
   name = "bad-1-stream"
 }
 
 module "bad_2_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.1.1"
+  version = "0.3.3"
 
   name = "bad-2-stream"
 }
