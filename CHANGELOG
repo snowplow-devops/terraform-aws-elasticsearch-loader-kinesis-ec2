@@ -1,3 +1,12 @@
+Version 0.6.1 (2026-12-16)
+--------------------------
+Add Greptile change management config
+Bump snowplow-devops/telemetry/snowplow module to 0.6.5
+Bump snowplow-devops/ec2-instance-type-metrics/aws module to 0.1.5
+Bump snowplow-devops/dynamodb-autoscaling/aws module to 0.2.4
+Bump snowplow-devops/service-ec2/aws module to 0.3.7
+Update module versions in usage examples
+
 Version 0.6.0 (2026-12-16)
 --------------------------
 Restrict CI triggers to main and pull requests, and set read-only token permissions
