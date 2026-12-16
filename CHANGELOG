@@ -1,3 +1,12 @@
+Version 0.6.0 (2026-12-16)
+--------------------------
+Restrict CI triggers to main and pull requests, and set read-only token permissions
+Bump snowplow-devops/telemetry/snowplow module to 0.6.4
+Bump snowplow-devops/service-ec2/aws module to 0.3.6
+Bump snowplow-devops/ec2-instance-type-metrics/aws module to 0.1.4
+Bump snowplow-devops/dynamodb-autoscaling/aws module to 0.2.3
+Upgrade to Amazon Linux 2023 and rename amazon_linux_2_ami_id to amazon_linux_2023_ami_id
+
 Version 0.5.1 (2026-09-26)
 --------------------------
 Update GitHub Actions to Node 24 and pin to commit SHAs
